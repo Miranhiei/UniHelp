@@ -2,7 +2,7 @@
 import { useRouter } from 'expo-router';
 import React, { useState } from 'react';
 import { ActivityIndicator, Alert, StyleSheet, Text, TextInput, TouchableOpacity, View } from 'react-native';
-import { createUser } from '../../service/auths';
+import { createUser } from '../../services/auths';
 
 export default function RegisterScreen() {
   const router = useRouter();

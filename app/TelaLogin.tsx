@@ -37,13 +37,12 @@ function getHttpErrorMessage(err: unknown) {
 export default function TelaLogin() {
   const router = useRouter();
 
-  // Login
   const [usuario, setUsuario] = useState('');
   const [senha, setSenha] = useState('');
   const [erro, setErro] = useState('');
   const [loading, setLoading] = useState(false);
 
-  // Cadastro Operador
+
   const [showCadastro, setShowCadastro] = useState(false);
   const [opNome, setOpNome] = useState('');
   const [opUser, setOpUser] = useState('');

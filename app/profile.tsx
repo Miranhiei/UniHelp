@@ -4,7 +4,7 @@ import axios from 'axios';
 import { useRouter } from 'expo-router';
 import React, { useEffect, useState } from 'react';
 import { ActivityIndicator, Alert, Image, Modal, ScrollView, StyleSheet, Text, TextInput, TouchableOpacity, View } from 'react-native';
-import { changePassword, fetchMe } from '../service/users';
+import { changePassword, fetchMe } from '../services/users';
 
 type User = {
   id?: string;
